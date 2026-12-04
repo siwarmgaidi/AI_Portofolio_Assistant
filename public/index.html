@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Siwar Mgaidi · Portfolio</title>
+  <meta name="description" content="Portfolio interactif de Siwar Mgaidi : posez vos questions à l'assistant IA sur son profil, ses projets et ses compétences." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 18c-21 0-34 16-34 36 0 20 13 34 34 34s34-14 34-34c0-20-13-36-34-36z' fill='%23fffdf6' stroke='%233b3437' stroke-width='5'/%3E%3Cellipse cx='38' cy='52' rx='5' ry='7' fill='%233b3437'/%3E%3Cellipse cx='62' cy='52' rx='5' ry='7' fill='%233b3437'/%3E%3Cpath d='M50 18c0-8 4-13 12-14-1 8-5 13-12 14z' fill='%23a9c58b' stroke='%233b3437' stroke-width='4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Décor : ciel, nuages (parallaxe), mer vivante, canvas d'effets -->
+  <div class="scene" aria-hidden="true">
+    <div class="sky"></div>
+    <div class="glow"></div>
+
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <g id="puff">
+          <circle cx="70" cy="72" r="34"/><circle cx="115" cy="52" r="44"/>
+          <circle cx="170" cy="46" r="48"/><circle cx="222" cy="68" r="36"/>
+          <circle cx="255" cy="84" r="24"/><rect x="40" y="72" width="230" height="32" rx="16"/>
+        </g>
+      </defs>
+      <symbol id="cloud" viewBox="0 0 300 120">
+        <use href="#puff" y="8" style="fill:var(--cloud-shade)"/>
+        <use href="#puff" style="fill:var(--cloud)"/>
+      </symbol>
+    </svg>
+
+    <div class="layer far" style="--k:8">
+      <div class="drift f1"><svg class="cloud"><use href="#cloud"/></svg></div>
+      <div class="drift f2"><svg class="cloud"><use href="#cloud"/></svg></div>
+      <div class="drift f3"><svg class="cloud"><use href="#cloud"/></svg></div>
+    </div>
+    <div class="layer near" style="--k:22">
+      <div class="drift n1"><svg class="cloud"><use href="#cloud"/></svg></div>
+      <div class="drift n2"><svg class="cloud"><use href="#cloud"/></svg></div>
+    </div>
+
+    <div class="sea">
+      <div class="island"></div>
+      <svg class="wave w1" viewBox="0 0 2880 60" preserveAspectRatio="none"><path d="M0 30Q90 5 180 30T360 30T540 30T720 30T900 30T1080 30T1260 30T1440 30T1620 30T1800 30T1980 30T2160 30T2340 30T2520 30T2700 30T2880 30V60H0Z"/></svg>
+      <svg class="wave w2" viewBox="0 0 2880 60" preserveAspectRatio="none"><path d="M0 30Q90 5 180 30T360 30T540 30T720 30T900 30T1080 30T1260 30T1440 30T1620 30T1800 30T1980 30T2160 30T2340 30T2520 30T2700 30T2880 30V60H0Z"/></svg>
+      <svg class="wave w3" viewBox="0 0 2880 60" preserveAspectRatio="none"><path d="M0 30Q90 5 180 30T360 30T540 30T720 30T900 30T1080 30T1260 30T1440 30T1620 30T1800 30T1980 30T2160 30T2340 30T2520 30T2700 30T2880 30V60H0Z"/></svg>
+    </div>
+
+    <canvas id="fx"></canvas>
+  </div>
+
+  <main class="app">
+    <header class="head">
+      <button id="mascot" class="mascot" type="button" aria-label="Faire sauter l'esprit"></button>
+      <div>
+        <h1>Siwar Mgaidi</h1>
+        <p>Curieuse de nature, passionnée par l'intelligence artificielle, la data et les nouvelles technologies.</p>
+      </div>
+    </header>
+
+    <section id="log" class="log" aria-live="polite"></section>
+
+    <div id="chips" class="chips"></div>
+
+    <form id="form" class="form">
+      <input id="input" type="text" dir="auto" maxlength="1000" placeholder="Posez une question sur mon profil…" autocomplete="off" aria-label="Votre question" />
+      <button id="send" type="submit">Envoyer</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
