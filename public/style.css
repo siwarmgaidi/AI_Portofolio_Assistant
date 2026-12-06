@@ -121,6 +121,18 @@ body {
 .head { display: flex; align-items: center; gap: 16px; padding: 20px 26px 16px; border-bottom: 2px dashed var(--line); }
 .head h1 { margin: 0; font: 500 clamp(1.6rem, 5vw, 2.3rem)/1.1 "Kiwi Maru", Georgia, serif; color: var(--ink); }
 .head p { margin: 6px 0 0; color: var(--muted); font-size: .98rem; max-width: 52ch; }
+.profile-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.profile-links a {
+  display: inline-flex; align-items: center; padding: 5px 12px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--bot); color: var(--link);
+  font-size: .88rem; font-weight: 700; text-decoration: none;
+  transition: transform .2s, background .2s, color .2s;
+}
+.profile-links a:hover {
+  transform: translateY(-2px);
+  background: var(--accent); border-color: var(--accent); color: var(--on-accent);
+}
 
 /* Mascotte (bouton) */
 .mascot { flex: none; width: 74px; height: 74px; padding: 0; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }

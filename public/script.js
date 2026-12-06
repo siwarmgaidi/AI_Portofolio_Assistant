@@ -12,6 +12,8 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 const SUGGESTIONS = [
   "Présente-toi",
   "Quelles sont tes compétences ?",
+  "Quelles sont mes soft skills ?",
+  "Pourquoi me choisir ?",
   "Parle-moi de tes projets",
   "Quelles certifications as-tu ?",
   "Comment te contacter ?",
@@ -195,11 +197,12 @@ function escapeHtml(s) {
 function renderText(text) {
   const html = escapeHtml(text)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-    .replace(/https?:\/\/[^\s<]+/g, (url) => {
+    .replace(/(?:https?:\/\/|www\.)[^\s<]+/g, (url) => {
       const m = url.match(/[.,;:!?)]+$/);
       const tail = m ? m[0] : "";
       const clean = tail ? url.slice(0, -tail.length) : url;
-      return `<a href="${clean}" target="_blank" rel="noopener noreferrer">${clean}</a>${tail}`;
+      const href = clean.startsWith("www.") ? `https://${clean}` : clean;
+      return `<a href="${href}" target="_blank" rel="noopener noreferrer">${clean}</a>${tail}`;
     })
     .replace(/(^|[\s(])([\w.+-]+@[\w-]+\.[\w.-]*\w)/g, '$1<a href="mailto:$2">$2</a>');
   return html

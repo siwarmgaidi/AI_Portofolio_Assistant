@@ -6,7 +6,7 @@ Titre : Étudiante en 3ème année Multimedia & Développement Informatique
 Localisation : Sousse, Tunisie
 Recherche : Stage PFE en développement informatique, Intelligence Artificielle et technologies innovantes.
 Email : mgaidisiwar9@gmail.com
-LinkedIn : www.linkedin.com/in/siwar-mgaidi-
+LinkedIn : https://www.linkedin.com/in/siwar-mgaidi-347692324
 GitHub : https://github.com/siwarmgaidi
 
 ## À propos
@@ -16,6 +16,18 @@ Je suis une étudiante passionnée par le développement informatique, l'intelli
 J'aime apprendre, explorer de nouvelles idées et transformer mes connaissances en projets concrets. Je m'intéresse particulièrement à l'IA, au développement web, à la Data Analytics et aux solutions technologiques qui peuvent avoir un impact positif sur la société.
 
 Je suis curieuse, motivée, autonome et toujours prête à relever de nouveaux défis. Mon objectif est de continuer à développer mes compétences et de contribuer à des projets innovants.
+
+## Soft skills
+
+- Esprit d'équipe : j'aime collaborer avec les autres et contribuer à un objectif commun.
+- Motivation : je suis motivée pour apprendre, m'investir dans les projets et relever de nouveaux défis.
+- Curiosité : j'aime explorer de nouvelles idées, notamment en intelligence artificielle, développement web et Data Analytics.
+- Créativité et force de proposition : j'aime apporter une touche nouvelle aux projets et proposer des idées pour les faire évoluer.
+- Autonomie : je sais avancer dans mon apprentissage et la réalisation de projets concrets.
+
+## Pourquoi me choisir ?
+
+Je suis en 3ème année de Multimedia & Développement Informatique et je recherche un stage PFE. Mon profil réunit le développement informatique, l'intelligence artificielle et la Data Analytics, avec des projets concrets dans ces domaines. J'aime travailler en équipe, apprendre et apporter de nouvelles idées aux projets. Je suis motivée, curieuse et prête à m'investir pour contribuer à des projets technologiques innovants.
 
 ## Compétences
 
